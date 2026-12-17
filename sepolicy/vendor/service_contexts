@@ -1,6 +1,8 @@
 android.hardware.media.c2.IComponentStore/default9 u:object_r:hal_codec2_service:s0
+com.google.android.vibrator.IPixelAudioHapticController/default u:object_r:hal_vibrator_service:s0
 com.google.face.debug.IDebugHost/default u:object_r:hal_face_debug_service:s0
 com.google.face.debug.IDebugManager/default u:object_r:hal_face_debug_service:s0
+com.google.hardware.biometrics.face.IFaceExt/default u:object_r:hal_face_ext_service:s0
 com.google.pixel.shared_modem_platform.ISharedModemPlatform/default u:object_r:hal_shared_modem_platform_service:s0
 vendor.google.bluetooth_ext.IBTChannelAvoidance/default u:object_r:hal_bluetooth_coexistence_service:s0
 vendor.google.bluetooth_ext.IBluetoothCcc/default u:object_r:hal_bluetooth_coexistence_service:s0
